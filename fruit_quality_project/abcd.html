@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JINKALA VISHNU VARDHAN | Computer Science Engineer</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #fff; overflow-x: hidden; background: #0a0a0a; }
+
+        /* 3D Animated Technical Background */
+        #threejs-canvas { 
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; 
+        }
+        .content { position: relative; z-index: 1; padding: 20px; max-width: 1200px; margin: 0 auto; }
+
+        /* Header */
+        header { text-align: center; padding: 100px 0 50px; background: linear-gradient(135deg, rgba(0,120,255,0.1), rgba(255,0,150,0.1)); backdrop-filter: blur(10px); border-radius: 20px; margin-bottom: 50px; }
+        h1 { font-size: 4rem; font-weight: 700; background: linear-gradient(45deg, #00f5ff, #ff00ff, #00ff88); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 10px; animation: glow 2s ease-in-out infinite alternate; }
+        .contact-info { font-size: 1.2rem; opacity: 0.9; margin-bottom: 20px; }
+        .social-links { display: flex; justify-content: center; gap: 20px; }
+        .social-links a { color: #00f5ff; text-decoration: none; font-weight: 500; transition: all 0.3s; }
+        .social-links a:hover { color: #ff00ff; transform: translateY(-3px); }
+
+        /* Sections */
+        section { margin-bottom: 60px; background: rgba(255,255,255,0.05); padding: 40px; border-radius: 20px; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.1); }
+        h2 { font-size: 2.5rem; margin-bottom: 30px; background: linear-gradient(45deg, #00f5ff, #ff00ff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; text-align: center; position: relative; }
+        h2::after { content: ''; position: absolute; bottom: -10px; left: 50%; transform: translateX(-50%); width: 80px; height: 4px; background: linear-gradient(45deg, #00f5ff, #ff00ff); border-radius: 2px; }
+        h3 { color: #00f5ff; margin: 25px 0 15px; font-size: 1.5rem; }
+
+        /* Skills Grid */
+        .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .skill-category { background: rgba(0,245,255,0.1); padding: 25px; border-radius: 15px; border: 1px solid rgba(0,245,255,0.3); }
+        .skill-list { list-style: none; }
+        .skill-list li { padding: 8px 0; opacity: 0.9; transition: all 0.3s; }
+        .skill-list li:hover { opacity: 1; transform: translateX(10px); color: #00f5ff; }
+
+        /* Projects */
+        .project { background: rgba(255,0,255,0.1); padding: 25px; border-radius: 15px; margin-bottom: 20px; border-left: 4px solid #ff00ff; transition: all 0.3s; }
+        .project:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(255,0,255,0.2); }
+        .project h4 { color: #ff00ff; margin-bottom: 10px; }
+
+        /* Animations */
+        @keyframes glow { 0% { text-shadow: 0 0 20px #00f5ff; } 100% { text-shadow: 0 0 40px #ff00ff; } }
+        @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-20px); } }
+        .float { animation: float 6s ease-in-out infinite; }
+
+        /* Responsive */
+        @media (max-width: 768px) { h1 { font-size: 2.5rem; } .contact-info { font-size: 1rem; } section { padding: 20px; margin-bottom: 30px; } }
+    </style>
+</head>
+<body>
+    <canvas id="threejs-canvas"></canvas>
+    
+    <div class="content">
+        <header>
+            <h1 class="float">JINKALA VISHNU VARDHAN</h1>
+            <div class="contact-info">
+                ⋄ Suryapet, Telangana, 508204<br>
+                +91-9391755433 | <a href="mailto:vishnusravan95@gmail.com">vishnusravan95@gmail.com</a>
+            </div>
+            <div class="social-links">
+                <a href="#">LinkedIn</a> | <a href="#">GitHub</a> | <a href="#">HackerRank</a> | <a href="#">LeetCode</a>
+            </div>
+        </header>
+
+        <section>
+            <h2>Objective</h2>
+            <p>Motivated Computer Science student with practical experience in Python, full-stack development, and technical troubleshooting. Eager to learn new technologies, take on real-world challenges, and contribute effectively to a forward-thinking organization.</p>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+                <div class="project">
+                    <h3>B.Tech Computer Science Engineering</h3>
+                    <p><strong>Vel Tech Rangarajan Dr. Sagunthala R&D Institute, Chennai</strong><br>2023 - 2027 | CGPA: 8.5/10</p>
+                </div>
+                <div class="project">
+                    <h3>Intermediate (12th)</h3>
+                    <p><strong>Kavitha Junior College, Kodad</strong><br>2021 - 2023 | 90%</p>
+                </div>
+                <div class="project">
+                    <h3>10th Class</h3>
+                    <p><strong>T.S Model School, Mattampally</strong><br>2020 - 2021 | CGPA: 9.7/10</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Programming</h3>
+                    <ul class="skill-list">
+                        <li>Python</li>
+                        <li>PHP</li>
+                        <li>JavaScript</li>
+                        <li>OOPs</li>
+                        <li>Data Structures & Algorithms</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Web Development</h3>
+                    <ul class="skill-list">
+                        <li>HTML, CSS, JavaScript</li>
+                        <li>PHP</li>
+                        <li>REST APIs</li>
+                        <li>MySQL</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>AI/ML & Database</h3>
+                    <ul class="skill-list">
+                        <li>Machine Learning</li>
+                        <li>Cloud Computing</li>
+                        <li>IoT, Networking</li>
+                        <li>MySQL, SQL</li>
+                        <li>Power BI</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Internship Experience</h2>
+            <div class="project">
+                <h3>AI Internship - INFOSYS</h3>
+                <p><strong>Nov 2025 - Present</strong></p>
+                <ul style="margin-top: 10px;">
+                    <li>Developed CreditPathAI, an AI-driven loan recovery optimization platform prototype.</li>
+                    <li>Built ML models predicting borrower default risk with actionable recommendations.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Key Projects</h2>
+            <div class="project">
+                <h4>🍎 Fruit Quality Detection</h4>
+                <p>AI-powered system that analyzes images, video, or live camera to predict freshness percentage, classify quality, and determine eatability. <a href="#" style="color: #00ff88;">Try it here</a></p>
+            </div>
+            <div class="project">
+                <h4>💳 CreditPathAI</h4>
+                <p>AI-driven loan recovery system that predicts borrower default risk, analyzes repayment behavior, and recommends personalized recovery actions.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Certifications</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px;">
+                <div class="project" style="border-left-color: #00f5ff;">
+                    <h4>Cisco: Networks</h4>
+                    <a href="#" style="color: #00f5ff;">View Certificate</a>
+                </div>
+                <div class="project" style="border-left-color: #ffaa00;">
+                    <h4>Infosys: Python</h4>
+                    <a href="#" style="color: #ffaa00;">View Certificate</a>
+                </div>
+                <div class="project" style="border-left-color: #00ff88;">
+                    <h4>Unstop: Data Structures</h4>
+                    <a href="#" style="color: #00ff88;">View Certificate</a>
+                </div>
+                <div class="project" style="border-left-color: #ff4444;">
+                    <h4>Hackathons Participation</h4>
+                    <a href="#" style="color: #ff4444;">View Details</a>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Soft Skills</h2>
+            <p>Communication • Self-Motivation • Teamwork • Problem-Solving • Adaptability • Time Management • Critical Thinking • Leadership • Creativity • Work Ethic • Interpersonal Skills</p>
+        </section>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script>
+        // Technical 3D Engineering Background Animation
+        const scene = new THREE.Scene();
+        const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+        const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('threejs-canvas'), alpha: true });
+        renderer.setSize(window.innerWidth, window.innerHeight);
+        renderer.setClearColor(0x0a0a0a, 0.8);
+
+        // Engineering-inspired 3D objects
+        const geometry = new THREE.IcosahedronGeometry(1, 1);
+        const material = new THREE.MeshPhongMaterial({ 
+            color: 0x00f5ff, 
+            wireframe: true, 
+            transparent: true, 
+            opacity: 0.6,
+            shininess: 100
+        });
+
+        const meshes = [];
+        for (let i = 0; i < 50; i++) {
+            const mesh = new THREE.Mesh(geometry, material.clone());
+            mesh.position.x = (Math.random() - 0.5) * 100;
+            mesh.position.y = (Math.random() - 0.5) * 100;
+            mesh.position.z = (Math.random() - 0.5) * 100;
+            mesh.rotation.x = Math.random() * Math.PI;
+            mesh.rotation.y = Math.random() * Math.PI;
+            mesh.scale.setScalar(Math.random() * 0.5 + 0.3);
+            scene.add(mesh);
+            meshes.push(mesh);
+        }
+
+        // Circuit board lines
+        const lineMaterial = new THREE.LineBasicMaterial({ color: 0xff00ff, transparent: true, opacity: 0.4 });
+        for (let i = 0; i < 20; i++) {
+            const points = [];
+            for (let j = 0; j < 6; j++) {
+                points.push(new THREE.Vector3(
+                    (Math.random() - 0.5) * 200,
+                    (Math.random() - 0.5) * 200,
+                    (Math.random() - 0.5) * 200
+                ));
+            }
+            const lineGeometry = new THREE.BufferGeometry().setFromPoints(points);
+            const line = new THREE.Line(lineGeometry, lineMaterial);
+            scene.add(line);
+        }
+
+        // Lighting
+        const ambientLight = new THREE.AmbientLight(0x404040, 0.4);
+        scene.add(ambientLight);
+        const pointLight = new THREE.PointLight(0x00ff88, 1, 100);
+        pointLight.position.set(50, 50, 50);
+        scene.add(pointLight);
+
+        camera.position.z = 50;
+
+        // Animation loop
+        function animate() {
+            requestAnimationFrame(animate);
+            
+            meshes.forEach((mesh, index) => {
+                mesh.rotation.x += 0.005 + index * 0.0001;
+                mesh.rotation.y += 0.01 + index * 0.0002;
+                mesh.position.z += 0.2;
+                if (mesh.position.z > 100) mesh.position.z = -100;
+            });
+
+            pointLight.position.x = Math.sin(Date.now() * 0.001) * 30;
+            pointLight.position.y = Math.cos(Date.now() * 0.001) * 30;
+
+            renderer.render(scene, camera);
+        }
+        animate();
+
+        // Responsive
+        window.addEventListener('resize', () => {
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+        });
+    </script>
+</body>
+</html>
